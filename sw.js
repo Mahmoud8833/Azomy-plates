@@ -95,6 +95,7 @@ const PRECACHE_URLS = [
   './assets/price-bg.svg',
   './assets/sar-symbol.svg',
   './css/styles.css',
+  './font/GE_SS_TWO_MEDIUM.otf',
   './index.html',
   './js/app.js',
   './manifest.json',
